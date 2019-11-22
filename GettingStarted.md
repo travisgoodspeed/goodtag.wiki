@@ -16,6 +16,9 @@ only U1 and C2 need to be populated.  Use solder paste and hot air so
 that the ground pad can be soldered, which will provide mechanical
 stability.
 
+If you ask Travis Goodspeed politely by email or a Twitter DM, he'll
+probably send you one or two.
+
 [[photos/goodtag11.jpg]]
 
 ## Compiling the RF430 Firmware
